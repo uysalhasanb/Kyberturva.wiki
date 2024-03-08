@@ -28,4 +28,4 @@ Valitettavasti VMWaren DHCP ei osaa antaa AD-palvelimeen integroidun DNS-palveli
 Reitittimen tehtävä on mahdollistaa verkkojen välinen tietoliikenne. VMWare Gateway `192.168.196.2` yhdistää virtuaalien verkon `192.168.196.0/24` luokan verkossa oleva reititin taas muodostaa yhteyden Internet-operaattorin verkoon ja operaattorin muut reitittimet lopulta internettiin.
 
 ## NAT-prosessi
-Reitittimeen on integroitu NAT-palvelu (Network Address Translation), joka muuttaa VMWare-verkon käyttämät IP-osoittee oikean koneen käyttämäksi IP-osoitteeksi. 
+Reitittimeen on integroitu NAT-palvelu (Network Address Translation), joka muuttaa VMWare-verkon käyttämät IP-osoitteet oikean koneen käyttämäksi IP-osoitteeksi. 
